@@ -1,0 +1,41 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# API Keys & Secrets
+.env
+*.key
+config.ini
+
+# Data & Databases
+vector_db/
+chroma_db/
+*.db
+*.sqlite
+
+# PDFs (your documents)
+pdfs/
+*.pdf
+
+# Outputs
+taxonomy.json
+*.pkl
+*.npy
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
